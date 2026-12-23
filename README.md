@@ -1,5 +1,7 @@
 # Diabetes Prediction
 
+[Analysis notebook](diabetes_prediction.ipynb) · [Python script](diabetes_prediction.py) · [Dataset](health%20care%20diabetes_New.csv)
+
 # Overview
 
 In this project, the objective is to predict whether the person has Diabetes or not based on various features such as Pregnancies, Insulin Level, Age, BMI. The data set that has used in this project has taken from the kaggle . "This dataset is originally from the National Institute of Diabetes and Digestive and Kidney Diseases. The objective of the dataset is to diagnostically predict whether or not a patient has diabetes, based on certain diagnostic measurements included in the dataset. Used classification machine learning approaches.
@@ -38,13 +40,13 @@ The motivation was to experiment with end to end machine learning model " Diabet
 
 First we checked the distribution of data. data is normally distributed.
 
-![download (2)](https://github.com/user-attachments/assets/12f68e00-9a6b-4862-bfed-85a7be59f91e)
+![download (2)](docs/images/blood-pressure.png)
 
 **Insulin Variable**
 
 Insulin variable distribution was right skewed upon checking found that there were a lot of 0 values. To make data normally disturbed used median method and replaced 0 with median of non zero values.
 
-![download (3)](https://github.com/user-attachments/assets/137e652c-0419-4730-a02b-6de6ab861fb7)
+![download (3)](docs/images/insulin.png)
 
 
 **Median** 
@@ -57,7 +59,7 @@ Replaced all rows with NA or 0 with Median. We also tried Mean but distribution 
 Explored the output variable and seems data is balanced where 65% values are o(no diabetes)  and 35% values are 1(yes diabetes).
 
 
-![download (4)](https://github.com/user-attachments/assets/e404df7e-1840-4cef-9b82-bc95cdd0c930)
+![download (4)](docs/images/outcome.png)
 
 
 
@@ -69,22 +71,22 @@ Skinthickness and BMI correlation value is 0.54.
 Glucose & outcome correlation value is 0.49.
 
 
-![download (5)](https://github.com/user-attachments/assets/ddc4bf0e-fa8a-4bfa-959c-7ddb19508858)
+![download (5)](docs/images/correlations.png)
 
 
 
 **Pair scatter plot**
 
-![download (7)](https://github.com/user-attachments/assets/68d96b0f-c764-4763-a8b9-cb96977088aa)
+![download (7)](docs/images/pair-plot.png)
 
 
 
 **PCA**
 
-![download](https://github.com/user-attachments/assets/3385b924-67bc-4dd8-9fc3-0d2926467668)
+![download](docs/images/pca.png)
 
 
-![download (1)](https://github.com/user-attachments/assets/e5085443-2df2-4e4d-b3f3-28c884be4f5d)
+![download (1)](docs/images/explained-variance.png)
 
 
 # Machine learning Mdel 
@@ -94,18 +96,18 @@ Glucose & outcome correlation value is 0.49.
 Implemented decision tree algorithm to predict the diabetes. Built with entropy as splitting method Highest precision (76%) achieved with tree depth 7.  
 
 
-![download (8)](https://github.com/user-attachments/assets/93e968b1-922d-440d-8868-8037f46fcf71)
+![download (8)](docs/images/decision-tree-depth.png)
 
 
-![download (9)](https://github.com/user-attachments/assets/9e4e1cc3-d284-4f51-87e5-61c5d34dbbc9)
+![download (9)](docs/images/decision-tree.png)
 
 
-<img width="456" alt="Screenshot 2024-08-02 at 10 20 57 AM" src="https://github.com/user-attachments/assets/91575854-f134-4950-8a47-e03e0d613536">
+<img width="456" alt="Screenshot 2024-08-02 at 10 20 57 AM" src="docs/images/decision-tree-confusion.png">
 
 **Decision tree classification report**
 
 
-<img width="795" alt="Screenshot 2024-08-02 at 10 21 09 AM" src="https://github.com/user-attachments/assets/5964e809-b728-4c01-853c-958929e7e77b">
+<img width="795" alt="Screenshot 2024-08-02 at 10 21 09 AM" src="docs/images/decision-tree-report.png">
 
 
 
@@ -113,16 +115,16 @@ Implemented decision tree algorithm to predict the diabetes. Built with entropy 
 **Random Forest**
 
 
-![download (10)](https://github.com/user-attachments/assets/ad27f656-1094-4bff-9da4-a40b1e50031a)
+![download (10)](docs/images/forest-depth.png)
 
 
-<img width="403" alt="Screenshot 2024-08-02 at 10 24 17 AM" src="https://github.com/user-attachments/assets/9b5a6b95-861e-4708-b5e4-e9a3e262f1c5">
+<img width="403" alt="Screenshot 2024-08-02 at 10 24 17 AM" src="docs/images/forest-confusion.png">
 
 
 **Random Forest classification report**
 
 
-<img width="765" alt="Screenshot 2024-08-02 at 10 24 27 AM" src="https://github.com/user-attachments/assets/c2d0e931-1d10-4691-8344-24215718e66f">
+<img width="765" alt="Screenshot 2024-08-02 at 10 24 27 AM" src="docs/images/forest-report.png">
 
 
 **Feature Importance in Random Forest**
@@ -130,12 +132,12 @@ Implemented decision tree algorithm to predict the diabetes. Built with entropy 
 Most important variables are - glucose, BMI, DPF
 
 
-![download (11)](https://github.com/user-attachments/assets/2bab6930-0728-45ae-8e92-65e7c6dd9de7)
+![download (11)](docs/images/feature-importance.png)
 
 
 **Conclusion**
 
-<img width="811" alt="Screenshot 2024-08-02 at 10 26 10 AM" src="https://github.com/user-attachments/assets/73ae7ebf-b32e-4daf-ad86-16d9a620ca80">
+<img width="811" alt="Screenshot 2024-08-02 at 10 26 10 AM" src="docs/images/conclusion.png">
 
 
 
@@ -163,4 +165,12 @@ The following points were the objective of the project .
 #A user has to put details like Number of Pregnancies, Insulin Level, Age, BMI etc .
 Once it get all the fields information , the prediction is displayed.
 
+## Credits and sources
 
+The original project presentation credits Shankar Gurjar and Kshitij Upasani. The [Pima Indians Diabetes Database](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database) comes from the National Institute of Diabetes and Digestive and Kidney Diseases.
+
+Two early commits also contained files from the [TMDB 5000 Movie Dataset](https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata). These files are unrelated to the diabetes analysis. The dataset carries the following notice.
+
+> This product uses the TMDB API but is not endorsed or certified by TMDB.
+
+[Source snapshot](https://github.com/Sayed-Mahdi/Diabetes_Prediction/tree/cb98eb7dd9e8b8244ddb0db580b72b0defca7348) · The original Git history records commits by Shankar Gurjar.
